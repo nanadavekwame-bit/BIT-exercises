@@ -1,0 +1,44 @@
+body{
+    background-image: url(../images/other/ghana-flag.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+/*I made the header blue because I like blue*/
+h1, ul {
+  color: rgb(0, 0, 112);
+}
+.text {
+  background-color: black;
+  color: white;
+}
+
+#title {
+  background-color: rgb(18, 2, 252);
+  font-size: 50px;
+  text-align: center;
+  text-decoration: underline;
+  color: aquamarine;
+}
+
+#title, .text {
+  border: 3px solid red;
+}
+
+h1:hover {
+  color: red;
+}
+button{
+    border: 2px;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    border-color: white;
+}
+button:hover{
+    border: 2px solid black;
+    color: black;
+    background-color: white;
+}
+#not{
+    text-decoration: line-through;
+}
